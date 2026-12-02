@@ -34,7 +34,7 @@ Result: 8 failures for `jsmith` from `10.10.10.20`, plus 1 failure for `administ
 
 > Each 4625 event contains two account names: the account making the request and the account that failed. `mvindex(Account_Name,-1)` picks the target account.
 
-<img width="3132" height="936" alt="8 failed login attempts" src="https://github.com/user-attachments/assets/65ede3b2-7c63-4641-b709-e23c5bea5489" />
+<img width="1587" height="742" alt="triggered alert results" src="https://github.com/user-attachments/assets/b43ae4e9-597a-42e0-8134-98333ae72a31" />
 
 ## Detection logic ##
 ```
