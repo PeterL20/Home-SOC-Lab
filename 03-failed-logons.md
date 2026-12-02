@@ -55,7 +55,7 @@ index=wineventlog EventCode=4625
 - Throttle: 10 minutes
 - Action: Add to Triggered Alerts
 
-<img width="869" height="1164" alt="image" src="https://github.com/user-attachments/assets/0d3c48c4-c8c7-479c-aecc-bc189c4c62e0" /> 
+<img width="858" height="1148" alt="image" src="https://github.com/user-attachments/assets/a04fc767-220b-47cb-9b5a-96df79bf081d" />
 
 ## Result ##
 The alert triggered after both test runs (09:45 and 09:55 UTC).
