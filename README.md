@@ -30,6 +30,7 @@ A small Active Directory and Splunk lab built in VirtualBox to practise SOC skil
 | 2 | Successful logon after multiple failures | 4625, 4624 | T1110.001, T1078 | [04-Success-After-Failures](04-Success-After-Failures.md) |
 | 3 | Account lockout | 4740 | T1110 | [05-Account-Lockout](05-Account-Lockout.md) |
 | 4 | Privileged group change | 4728, 4732, 4756 | T1098 | [06-Privileged-Group-Change](06-Privileged-Group-Change.md) |
+| 5 | Encoded PowerShell command | Sysmon 1 | T1059.001, T1027 | [07-Encoded-PowerShell](07-Encoded-PowerShell.md) |
 
 Each write-up covers the objective, how I simulated the activity, the Splunk search, the alert settings, the result and its limitations.
 
