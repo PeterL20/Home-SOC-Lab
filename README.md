@@ -32,6 +32,7 @@ A small Active Directory and Splunk lab built in VirtualBox to practise SOC skil
 | 4 | Privileged group change | 4728, 4732, 4756 | T1098 | [06-Privileged-Group-Change](06-Privileged-Group-Change.md) |
 | 5 | Encoded PowerShell command | Sysmon 1 | T1059.001, T1027 | [07-Encoded-PowerShell](07-Encoded-PowerShell.md) |
 | 6 | Scheduled task created (schtasks) | Sysmon 1 | T1053.005 | [08-Scheduled-Task-Persistence](08-Scheduled-Task-Persistence.md) |
+| 7 | Local account created | 4720, Sysmon 1 | T1136.001 | [09-Local-Account-Creation](09-Local-Account-Creation.md) |
 
 Each write-up covers the objective, how I simulated the activity, the Splunk search, the alert settings, the result and its limitations.
 
